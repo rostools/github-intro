@@ -5,7 +5,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17019292.svg)](https://doi.org/10.5281/zenodo.17019292)
 [![Copier](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/copier-org/copier/master/img/badge/badge-grayscale-inverted-border-teal.json?raw=true.svg)](https://github.com/copier-org/copier)
 [![GitHub
-License](https://img.shields.io/github/license/rostools/github-intro)](https://github.com/rostools/github-intro/blob/main/LICENSE.md)
+License](https://img.shields.io/github/license/rostools/github-intro.png)](https://github.com/rostools/github-intro/blob/main/LICENSE.md)
 [![GitHub
 Release](https://img.shields.io/github/v/release/rostools/github-intro.svg)](https://github.com/rostools/github-intro/releases/latest)
 [![Build
@@ -117,7 +117,7 @@ pull requests :tada:
 [@lwjohnst86](https://github.com/lwjohnst86),
 [@signekb](https://github.com/signekb),
 [@K-Beicher](https://github.com/K-Beicher),
-[@martonvago](https://github.com/martonvago)
+[@fruvago](https://github.com/fruvago)
 
 ## Licensing
 
